@@ -43,6 +43,9 @@ To create a 3D model from given orthographic projection.
 
 ## OUTPUT:
 
+<img width="1503" height="1047" alt="CAD Drawing Sheet with Updated Title Block" src="https://github.com/user-attachments/assets/6648f09d-186c-44fe-9ef2-aec3d301e3a6" />
+
+
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
 
